@@ -148,10 +148,9 @@ main(int argc, char **argv)
                 return 1;
             }
         } else if (strcmp(argv[i], "--radix") == 0 && i + 1 < argc) {
-            if (!tk_num(argv[++i], &radix) || radix < 2 || radix > 12 ||
-                radix == 5 || radix == 6 || radix == 9 ||
-                radix == 10 || radix == 11) {
-                fprintf(stderr, "takahe: --radix wants 2, 3, 4, 7, 8 "
+            if (!tk_num(argv[++i], &radix) || (radix != 2 &&
+                radix != 3 && radix != 7 && radix != 12)) {
+                fprintf(stderr, "takahe: --radix wants 2, 3, 7 "
                         "or 12, got '%s'\n", argv[i]);
                 return 1;
             }
@@ -549,9 +548,7 @@ main(int argc, char **argv)
                                 cd_lib_t *cl = (cd_lib_t *)calloc(1, sizeof(cd_lib_t));
                                 const char *cdf = "defs/cells.def";
                                 if (radix == 3) cdf = "defs/cells_ter.def";
-                                else if (radix == 4) cdf = "defs/cells_dna.def";
                                 else if (radix == 7) cdf = "defs/cells_epist.def";
-                                else if (radix == 8) cdf = "defs/cells_iching.def";
                                 else if (radix == 12) cdf = "defs/cells_doz.def";
                                 if (cl) {
                                     if (cd_load(cl, tk_data(cdf)) == 0)

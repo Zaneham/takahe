@@ -90,7 +90,6 @@ takahe/
     dozenal_alu.sv    Dozenal ALU (generates, instances).
     voyager_fds.sv    Voyager flight computer.
     ruru.sv           Probabilistic processor.
-    qsim.sv           Quantum circuit accelerator.
     (+ more)
 
 

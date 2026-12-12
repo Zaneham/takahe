@@ -51,7 +51,6 @@ All synthesise with zero parse errors and zero multi-driver nets:
 | **Minuteman D17B** | Guidance computer | 231 | `designs/minuteman_d17b.sv` |
 | **Dozenal ALU** | Base-12 arithmetic | 41 | `designs/dozenal_alu.sv` |
 | **Ruru** | Probabilistic processor | 157 | `designs/ruru.sv` |
-| **qsim** | Quantum gate simulator | 59 | `designs/qsim.sv` |
 | **Setun-70** | Ternary processor | 153 | `designs/setun70.sv` |
 | **VHDL ALU** | 8-bit ALU (VHDL) | 107 | `designs/vhdl_alu.vhd` |
 
